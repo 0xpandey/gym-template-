@@ -92,8 +92,8 @@ Contributions are welcome! Feel free to fork the repo and submit a pull request.
 
 For any inquiries or collaboration:
 
-* Email: [your-email@example.com](mailto:your-email@example.com)
-* LinkedIn: your-linkedin-profile
+* Email: [ompandey622@gmail.com](mailto:ompandey622@example.com)
+* LinkedIn: https://www.linkedin.com/in/om-pandey-42974932a/
 
 ---
 
